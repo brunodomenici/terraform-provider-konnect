@@ -1,0 +1,53 @@
+src/identity_directory_data_source.go
+  s_851ec5947f4e8c::t_b6220427328da7 1-129,131-143
+  s_851ec5947f4e8c::t_d7bd4a5c196326 130
+internal/provider/identity_directory_data_source_test.go
+  s_851ec5947f4e8c::t_bf194cae5a7de9 1-22
+internal/sdk/identity_directory_lookup_test.go
+  s_851ec5947f4e8c::t_d7bd4a5c196326 1-89
+tests/resources/identityorg/identity_directory_test.go
+  s_851ec5947f4e8c::t_d7bd4a5c196326 50-53
+  s_851ec5947f4e8c::t_b6220427328da7 23-26
+gen.yaml
+  s_851ec5947f4e8c::t_d7bd4a5c196326 39
+  s_851ec5947f4e8c::t_b6220427328da7 36-38
+internal/sdk/identity_directory_lookup.go
+  s_851ec5947f4e8c::t_b6220427328da7 1-79,83-88,90-103,107-116
+  s_851ec5947f4e8c::t_bf194cae5a7de9 80-82
+  s_851ec5947f4e8c::t_d7bd4a5c196326 89,104-106
+examples/data/identity_directory.tf
+  s_851ec5947f4e8c::t_b6220427328da7 1-7
+CHANGELOG.md
+  s_851ec5947f4e8c::t_b6220427328da7 3-7
+docs/data-sources/identity_directory.md
+  s_851ec5947f4e8c::t_b6220427328da7 1-44
+CONTRIBUTING.md
+  s_851ec5947f4e8c::t_a53d74129508fb 50-60
+tests/resources/identityorg/testdata/TestIdentityDirectory/CRUD/main.tf
+  s_851ec5947f4e8c::t_b6220427328da7 8-12
+internal/provider/provider.go
+  s_851ec5947f4e8c::t_b6220427328da7 451
+tests/resources/identityorg/testdata/TestIdentityDirectory/CRUD/2/main-step-2.tf
+  s_851ec5947f4e8c::t_d7bd4a5c196326 8-12
+src/identity_directory_data_source_test.go
+  s_851ec5947f4e8c::t_7613a9910f7428 54-56,59-61,64-66
+  s_851ec5947f4e8c::t_a53d74129508fb 1-30,33-51,67-75,77-99,102-220
+  s_851ec5947f4e8c::t_df2112239f9c2f 31-32,76,100-101
+  s_851ec5947f4e8c::t_ee22358efa4a79 52-53,57-58,62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a9d13fc3f030a3a823bbfbc2bda48966340bfb4",
+  "prompts": {},
+  "sessions": {
+    "s_851ec5947f4e8c": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "5319c11f-d8e3-403b-8fe4-cb0329ac958c",
+        "model": "unknown"
+      },
+      "human_author": "brunodomenici <bruno.domenici@adeo.com>"
+    }
+  }
+}
